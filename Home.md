@@ -1,1 +1,7 @@
-1. http状态码
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "hello world" << endl;
+}
